@@ -1,0 +1,204 @@
+@import url("https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+
+
+/* variables */
+:root {
+  --color-header:#F2D7D9;
+  --color-fondo: #000000;
+  --color-texto: #f6f6f6;
+  --color-titulo: #22d4fd;
+  --color-hover: #FF8F8F;
+  --color-hover2: #272727;
+  --color-footer: #E1ACAC;
+  --fuente-montserrat: "Montserrat", sans-serif;
+  --fuente-krona: "Krona One", sans-serif;
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  text-align: left;
+}
+.logo{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.nav{
+  display: flex;
+  justify-content: end;
+  background-color: var(--color-header);
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: var(--color-header);
+  gap: 30px;
+  list-style: none;
+  padding-left: 0;
+}
+
+.menu-link {
+  background-color: var(--color-header);
+  color: var(--color-fondo);
+  padding: 20px;
+  font-size: 1rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+}
+.menu-link:hover {
+  background-color: var(--color-hover);
+  color: var(--color-fondo);;
+}
+
+.titulo {
+  font-size: 2rem;
+  color: var(--color-titulo);
+  font-family: "Krona One", sans-serif;
+}
+.sub-titulo {
+  font-family: "krona One", sans-serif;
+  font-size: 1.255rem;
+  font-weight: 400;
+  text-align: left;
+  color: var(--color-header);
+}
+.texto {
+  /* font-size: 1.5rem; */
+  font-family: "Montserrat", sans-serif;
+}
+.resaltar {
+  color: var(--color-header);
+}
+
+.principal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5%;
+  gap: 30px;
+}
+.text-center{
+  text-align: center;
+  padding:10px;
+}
+/* .contenido {
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
+} */
+
+
+/* ENLACES REDES SOCIALES */
+
+.enlaces {
+  justify-content: space-between;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  margin: 20px;
+}
+.enlace-link {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  border: 2px solid var(--color-header);
+  width: 50%;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 21.5px 25%;
+  text-decoration: none;
+  color: var(--color-texto);
+  font-family: var(--fuente-montserrat);
+}
+.enlace-link:hover {
+  background-color: var(--color-hover2);
+  cursor: pointer;
+  color: var(--color-texto);
+}
+
+.imagen {
+  width: 35%;
+  border-radius: 50%;
+}
+
+.block{
+  list-style: none;
+}
+.block>li::before {
+  font: var(--fa-font-solid);
+  font-family: FontAwesome;
+  content: '\e671';
+  color: #E1ACAC;
+  padding: 5px 10px 0px 0px;
+}
+.lista>.block>li>b::before {
+  font: var(--fa-font-solid);
+  font-family: FontAwesome;
+  content: '\e671';
+  color: #E1ACAC;
+  padding: 5px 10px 0px 0px;
+}
+
+@media (max-width: 329px) {
+  .header {
+    padding: 10%;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    /* padding: 10%; */
+  }
+  .imagen {
+    width: 50%;
+  }
+  .menu {
+    justify-content: center;
+  }
+  .principal {
+    flex-direction: column-reverse;
+  }
+  .imagen {
+    width: 100%;
+    margin: auto;
+  }
+
+  .titulo {
+    font-size: 1.25rem;
+    width: auto;
+  }
+  .contenido {
+    width: auto;
+  }
+  .texto {
+    font-size: 1rem;
+  }
+}
+
+/* FOOTER */
+
+.footer {
+  background-color: var(--color-header);
+  padding: 10px;
+}
+
+.footer > p {
+  font-size: 15px;
+  text-align: center;
+  color: var(--color-fondo);;
+}
+
+.block>.icon::before {
+  font: var(--fa-font-solid);
+  font-family: FontAwesome;
+  content: '\f046';
+}
