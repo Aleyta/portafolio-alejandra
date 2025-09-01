@@ -85,7 +85,7 @@ body {
 }
 .text-center{
   text-align: center;
-  padding:10px;
+  padding: 15px;
 }
 /* .contenido {
   display: flex;
@@ -137,7 +137,7 @@ body {
   font: var(--fa-font-solid);
   font-family: FontAwesome;
   content: '\e671';
-  color: #E1ACAC;
+  color: var(--color-footer);
   padding: 5px 10px 0px 0px;
 }
 .lista>.block>li>b::before {
@@ -155,9 +155,7 @@ body {
 }
 
 @media (max-width: 768px) {
-  .header {
-    /* padding: 10%; */
-  }
+
   .imagen {
     width: 50%;
   }
